@@ -1,5 +1,14 @@
 heisann 
 hhhhhhhhh
 hei Aksel
+<<<<<<< HEAD
 hei leon
 NIGGER
+=======
+hei leon 
+<<<<<<< HEAD
+o algo o algo
+=======
+NIGGER
+>>>>>>> 04a08394c7e8098a8b3e6c0b9488f95eee2b3129
+>>>>>>> a0f9a8a7c5a8f99f0df2e832029325cae1cc4f6e
